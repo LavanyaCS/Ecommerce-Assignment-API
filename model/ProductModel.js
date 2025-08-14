@@ -1,0 +1,46 @@
+const products = [
+    {
+        id:1,
+        title:"title1",
+        description:"description1",
+        quantity:20,
+        price:200,
+        stock:"In-stock"
+    },{
+        id:2,
+        title:"title2",
+        description:"description2",
+        quantity:10,
+        price:700,
+        stock:"In-stock"
+    },{
+        id:3,
+        title:"title3",
+        description:"description3",
+        quantity:80,
+        price:1000,
+        stock:"Out-stock"
+    },{
+        id:4,
+        title:"title4",
+        description:"description4",
+        quantity:200,
+        price:50,
+        stock:"In-stock"
+    },{
+        id:5,
+        title:"title5",
+        description:"description5",
+        quantity:90,
+        price:100,
+        stock:"Out-stock"
+    },{
+        id:6,
+        title:"title6",
+        description:"description6",
+        quantity:10,
+        price:2000,
+        stock:"Instock"
+    }
+]
+module.exports = products;
